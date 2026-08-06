@@ -66,6 +66,11 @@ body {
 	pointer-events: none;
 }
 
+.letter {
+	transform-box: fill-box;
+	transform-origin: bottom;
+}
+
 svg:has(.letter:hover) .letter > .content {
 	transform: translateX(-96px);
 }

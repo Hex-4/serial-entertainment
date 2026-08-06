@@ -337,6 +337,7 @@ import "../styles/global.css";
 				</form>
 			</div>
 			<script is:inline>
+				var introDone = false;
 				(function () {
 					var dirs = [
 						[0, -200],
@@ -431,6 +432,7 @@ import "../styles/global.css";
 												"transitionend",
 												handler,
 											);
+											introDone = true;
 										}
 									},
 								);
@@ -481,7 +483,61 @@ import "../styles/global.css";
 							btn.disabled = false;
 						});
 				});
-			</script>
+
+				var ctx;
+
+				const NOTES = {
+					"letter-s": 261.63,
+					"letter-e": 293.66,
+					"letter-r": 329.63,
+					"letter-i": 392.00,
+					"letter-a": 440.00,
+					"letter-l": 523.25
+				};
+
+				////// instrument stuff!
+				document.querySelectorAll(".letter").forEach(function (element) {
+					const freq = NOTES[element.id]
+					element.addEventListener("pointerdown", function () {
+						boop(element, freq)
+					})
+				})
+
+				function boop(element, freq) {
+					if (!introDone) return;
+					if (!ctx) {
+						ctx = new AudioContext()
+					}
+
+					element.animate(
+						[
+							{transform: "scaleY(1)"},
+							{transform: "scaleY(0.85)"},
+							{transform: "scaleY(1.08)"},
+							{transform: "scaleY(1)"}
+						],
+						{
+							duration: 800,
+							easing: "cubic-bezier(0.2, 1.4, 0.4, 1)",
+						}
+					)
+
+					var t = ctx.currentTime
+					var osc = ctx.createOscillator()
+					var gain = ctx.createGain()
+
+					osc.type = "triangle"
+					osc.frequency.value = freq
+
+					gain.gain.setValueAtTime(0.5, t)
+					gain.gain.exponentialRampToValueAtTime(0.001, t + 0.5)
+
+					osc.connect(gain)
+					gain.connect(ctx.destination)
+					osc.start(t)
+					osc.stop(t + 0.6)
+				}
+				</script>
 		</main>
 	</body>
 </html>
