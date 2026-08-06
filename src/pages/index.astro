@@ -1,5 +1,5 @@
 ---
-
+import "../styles/global.css";
 ---
 
 <html lang="en">
@@ -8,10 +8,480 @@
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="viewport" content="width=device-width" />
+		<meta
+			name="description"
+			content="a subscription game club. small handmade indie games, delivered to your inbox every few weeks."
+		/>
+		<!-- opengraph stuff -->
+		<meta property="og:title" content="SERIAL ENTERTAINMENT" />
+		<meta
+			property="og:description"
+			content="a subscription game club. small handmade indie games, delivered to your inbox every few weeks."
+		/>
+		<meta property="og:type" content="website" />
+		<meta property="og:url" content="https://serial.quest" />
+		<meta property="og:image" content="/og.png" />
+		<!-- end opengraph stuff -->
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Handjet:wght,ELSH@100..900,2&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Jersey+10&display=swap"
+			rel="stylesheet"
+		/>
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
+		<title>SERIAL ENTERTAINMENT</title>
 	</head>
-	<body>
-		<h1>Astro</h1>
+	<body class="bg-bg w-screen h-screen">
+		<main
+			class="relative z-10 flex items-center justify-center min-h-screen flex-col gap-4 overflow-hidden"
+		>
+			<svg
+				class="serial-logo w-full max-w-3xl px-8"
+				style="overflow:visible"
+				viewBox="0 0 1504 160"
+				fill="none"
+				xmlns="http://www.w3.org/2000/svg"
+			>
+				<!-- S -->
+				<g class="letter" id="letter-s">
+					<rect
+						x="0"
+						y="0"
+						width="256"
+						height="160"
+						fill="transparent"></rect>
+					<g class="content">
+						<rect
+							class="stretch"
+							x="32"
+							y="0"
+							width="192"
+							height="32"
+							style="--ow:192"
+							fill="#FFDAA6"></rect>
+						<rect x="0" y="32" width="32" height="32" fill="#FFDAA6"
+						></rect>
+						<rect
+							class="stretch"
+							x="32"
+							y="64"
+							width="160"
+							height="32"
+							style="--ow:160"
+							fill="#FFDAA6"></rect>
+						<rect
+							class="shift"
+							x="192"
+							y="96"
+							width="32"
+							height="32"
+							style="--ox:192"
+							fill="#FFDAA6"></rect>
+						<rect
+							class="stretch"
+							x="0"
+							y="128"
+							width="192"
+							height="32"
+							style="--ow:192"
+							fill="#FFDAA6"></rect>
+					</g>
+				</g>
+				<!-- E -->
+				<g class="letter" id="letter-e">
+					<rect
+						x="256"
+						y="0"
+						width="256"
+						height="160"
+						fill="transparent"></rect>
+					<g class="content">
+						<rect
+							class="stretch"
+							x="288"
+							y="0"
+							width="192"
+							height="32"
+							style="--ow:192"
+							fill="#FFDAA6"></rect>
+						<rect
+							x="256"
+							y="32"
+							width="32"
+							height="96"
+							fill="#FFDAA6"></rect>
+						<rect
+							class="stretch"
+							x="288"
+							y="64"
+							width="192"
+							height="32"
+							style="--ow:192"
+							fill="#FFDAA6"></rect>
+						<rect
+							class="stretch"
+							x="288"
+							y="128"
+							width="192"
+							height="32"
+							style="--ow:192"
+							fill="#FFDAA6"></rect>
+					</g>
+				</g>
+				<!-- R -->
+				<g class="letter" id="letter-r">
+					<rect
+						x="512"
+						y="0"
+						width="256"
+						height="160"
+						fill="transparent"></rect>
+					<g class="content">
+						<rect
+							class="stretch"
+							x="512"
+							y="0"
+							width="192"
+							height="32"
+							style="--ow:192"
+							fill="#FFDAA6"></rect>
+						<rect
+							x="512"
+							y="32"
+							width="32"
+							height="128"
+							fill="#FFDAA6"></rect>
+						<rect
+							class="shift"
+							x="704"
+							y="32"
+							width="32"
+							height="32"
+							style="--ox:704"
+							fill="#FFDAA6"></rect>
+						<rect
+							class="stretch"
+							x="544"
+							y="64"
+							width="160"
+							height="32"
+							style="--ow:160"
+							fill="#FFDAA6"></rect>
+						<rect
+							class="shift"
+							x="704"
+							y="96"
+							width="32"
+							height="64"
+							style="--ox:704"
+							fill="#FFDAA6"></rect>
+					</g>
+				</g>
+				<!-- I -->
+				<g class="letter" id="letter-i">
+					<rect
+						x="768"
+						y="0"
+						width="256"
+						height="160"
+						fill="transparent"></rect>
+					<g class="content">
+						<rect
+							class="stretch"
+							x="768"
+							y="0"
+							width="224"
+							height="32"
+							style="--ow:224"
+							fill="#FFDAA6"></rect>
+						<rect
+							x="864"
+							y="32"
+							width="32"
+							height="96"
+							fill="#FFDAA6"></rect>
+						<rect
+							class="stretch"
+							x="768"
+							y="128"
+							width="224"
+							height="32"
+							style="--ow:224"
+							fill="#FFDAA6"></rect>
+					</g>
+				</g>
+				<!-- A -->
+				<g class="letter" id="letter-a">
+					<rect
+						x="1024"
+						y="0"
+						width="256"
+						height="160"
+						fill="transparent"></rect>
+					<g class="content">
+						<rect
+							class="stretch"
+							x="1056"
+							y="0"
+							width="160"
+							height="32"
+							style="--ow:160"
+							fill="#FFDAA6"></rect>
+						<rect
+							x="1024"
+							y="32"
+							width="32"
+							height="128"
+							fill="#FFDAA6"></rect>
+						<rect
+							class="shift"
+							x="1216"
+							y="32"
+							width="32"
+							height="128"
+							style="--ox:1216"
+							fill="#FFDAA6"></rect>
+						<rect
+							class="stretch"
+							x="1056"
+							y="64"
+							width="160"
+							height="32"
+							style="--ow:160"
+							fill="#FFDAA6"></rect>
+					</g>
+				</g>
+				<!-- L -->
+				<g class="letter" id="letter-l">
+					<rect
+						x="1280"
+						y="0"
+						width="224"
+						height="160"
+						fill="transparent"></rect>
+					<g class="content">
+						<rect
+							x="1280"
+							y="0"
+							width="32"
+							height="128"
+							fill="#FFDAA6"></rect>
+						<rect
+							class="stretch"
+							x="1312"
+							y="128"
+							width="192"
+							height="32"
+							style="--ow:192"
+							fill="#FFDAA6"></rect>
+					</g>
+				</g>
+			</svg>
+			<div
+				id="page-content"
+				style="display:none"
+				class="flex flex-col items-center gap-4 px-6"
+			>
+				<p class="font-jersey text-[30px] sm:text-[40px]">
+					game subscription club.
+				</p>
+				<p class="font-plex text-md text-center max-w-150 text-balance">
+					for a fair per-game price, get a small, handmade indie game
+					in your inbox every few weeks. made by a developer & artist
+					duo who care.
+				</p>
+				<p class="font-plex text-md text-center max-w-150 text-balance">
+					subscribers get source code, assets, and a newsletter with
+					polls, behind-the-scenes, and other shenanigans :)
+				</p>
+				<p class="font-plex text-md text-center max-w-150 text-balance">
+					we're currently working on setting everything up! until
+					then, you can drop an email to join the waitlist, or go and
+					check out some of <a
+						href="https://serialquest.itch.io"
+						class="text-accent underline underline-offset-3 hover:underline-offset-6 transition-all duration-200"
+						>our previous games</a
+					> - they're all free!
+				</p>
+				<form
+					id="waitlist-form"
+					class="flex flex-col items-center gap-2 mt-2"
+				>
+					<div
+						class="bracket-wrap flex items-center font-plex text-lg"
+					>
+						<span
+							class="bracket bracket-l text-accent text-2xl select-none transition-transform duration-400"
+							>[</span
+						>
+						<input
+							type="email"
+							name="email"
+							placeholder="you@email.com"
+							required
+							autocomplete="email"
+							class="bg-transparent border-none outline-none text-text font-plex text-lg w-64 py-1 px-2 placeholder:text-text/35"
+						/>
+						<button
+							type="submit"
+							class="bg-transparent border-none text-accent text-xl cursor-pointer px-2 py-1 rounded transition-all duration-300 hover:translate-x-0.5 hover:text-glow hover:drop-shadow-[0_0_6px_var(--color-glow)]"
+							>(&gt;)</button
+						>
+						<span
+							class="bracket bracket-r text-accent text-2xl select-none transition-transform duration-400"
+							>]</span
+						>
+					</div>
+					<p class="form-msg font-plex text-xs min-h-4 text-accent">
+					</p>
+				</form>
+			</div>
+			<script is:inline>
+				(function () {
+					var dirs = [
+						[0, -200],
+						[0, 200],
+						[-350, 0],
+						[350, 0],
+					];
+					var els = document.querySelectorAll(".letter > .content");
+					// phase 1: hide letters at random offsets
+					els.forEach(function (el) {
+						var d = dirs[Math.floor(Math.random() * 4)];
+						el.style.opacity = "0";
+						el.style.transform =
+							"translate(" + d[0] + "px, " + d[1] + "px)";
+					});
+					// phase 2: fly letters in with stagger
+					requestAnimationFrame(function () {
+						requestAnimationFrame(function () {
+							els.forEach(function (el, i) {
+								setTimeout(
+									function () {
+										el.style.transition =
+											"transform 0.7s cubic-bezier(0.15, 0.6, 0.1, 1), opacity 0.5s ease";
+										el.style.transform = "";
+										el.style.opacity = "";
+										el.addEventListener(
+											"transitionend",
+											function handler(e) {
+												if (
+													e.propertyName ===
+													"transform"
+												) {
+													el.style.transition = "";
+													el.removeEventListener(
+														"transitionend",
+														handler,
+													);
+												}
+											},
+										);
+									},
+									200 + i * 600,
+								);
+							});
+						});
+					});
+					// phase 3: after logo settles, FLIP slide up + reveal content
+					var logoEnd = (els.length - 1) * 650 + 1400;
+					setTimeout(function () {
+						var svg = document.querySelector(".serial-logo");
+						var content = document.getElementById("page-content");
+						var startY = svg.getBoundingClientRect().top;
+						// reveal container but keep invisible
+						content.style.display = "";
+						content.style.opacity = "0";
+						// measure how far the SVG shifted
+						var endY = svg.getBoundingClientRect().top;
+						var diff = startY - endY;
+						// freeze at centered position
+						svg.style.transform = "translateY(" + diff + "px)";
+						content.style.transform = "translateY(" + diff + "px)";
+						requestAnimationFrame(function () {
+							requestAnimationFrame(function () {
+								// slide up
+								svg.style.transition =
+									"transform 1.2s cubic-bezier(0.15, 0.6, 0.1, 1)";
+								svg.style.transform = "";
+								// slide up + fade in content
+								content.style.transition =
+									"transform 1.2s cubic-bezier(0.15, 0.6, 0.1, 1), opacity 0.9s ease 0.3s";
+								content.style.transform = "";
+								content.style.opacity = "";
+								// cleanup
+								svg.addEventListener(
+									"transitionend",
+									function handler(e) {
+										if (e.propertyName === "transform") {
+											svg.style.transition = "";
+											svg.removeEventListener(
+												"transitionend",
+												handler,
+											);
+										}
+									},
+								);
+								content.addEventListener(
+									"transitionend",
+									function handler(e) {
+										if (e.propertyName === "transform") {
+											content.style.transition = "";
+											content.removeEventListener(
+												"transitionend",
+												handler,
+											);
+										}
+									},
+								);
+							});
+						});
+					}, logoEnd);
+				})();
+
+				var form = document.getElementById("waitlist-form");
+				var msg = form.querySelector(".form-msg");
+				form.addEventListener("submit", function (e) {
+					e.preventDefault();
+					var email = form.email.value;
+					var btn = form.querySelector("button");
+					btn.disabled = true;
+					msg.textContent = "";
+					msg.classList.remove("animate-msg-in");
+					fetch("/drop-an-email", {
+						method: "POST",
+						headers: { "Content-Type": "application/json" },
+						body: JSON.stringify({ email: email }),
+					})
+						.then(function (res) {
+							if (res.status === 409) {
+								msg.textContent = "you're already in, silly!";
+								return;
+							}
+							if (!res.ok) throw new Error();
+							return res.text();
+						})
+						.then(function (text) {
+							if (text == null) return;
+							msg.textContent =
+								text === "you've been re-subscribed"
+									? text
+									: "you're in :)";
+							form.email.value = "";
+						})
+						.catch(function () {
+							msg.textContent =
+								"something went wrong, try again?";
+						})
+						.finally(function () {
+							if (msg.textContent)
+								msg.classList.add("animate-msg-in");
+						})
+						.finally(function () {
+							btn.disabled = false;
+						});
+				});
+			</script>
+		</main>
 	</body>
 </html>

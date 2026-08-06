@@ -1,0 +1,116 @@
+@import "tailwindcss";
+@theme {
+	--color-text: #ffdaa6;
+	--color-accent: #fdbb2e;
+	--color-bg: #261606;
+	--color-glow: #eeb14f;
+	--font-handjet: "Handjet", sans-serif;
+	--font-plex: "IBM Plex Mono", monospace;
+	--font-jersey: "Jersey 10", sans-serif;
+	--animate-msg-in: msg-in 0.4s cubic-bezier(0.15, 0.6, 0.1, 1) forwards;
+}
+
+@keyframes msg-in {
+	from {
+		opacity: 0;
+		transform: translateY(4px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+@keyframes grain {
+	0%,
+	100% {
+		background-position: 0 0;
+	}
+	10% {
+		background-position: -120px 60px;
+	}
+	20% {
+		background-position: 80px -40px;
+	}
+	30% {
+		background-position: -60px -120px;
+	}
+	40% {
+		background-position: 120px 80px;
+	}
+	50% {
+		background-position: -40px 120px;
+	}
+	60% {
+		background-position: 60px -80px;
+	}
+	70% {
+		background-position: -120px 40px;
+	}
+	80% {
+		background-position: 40px -120px;
+	}
+	90% {
+		background-position: -80px 60px;
+	}
+}
+
+html,
+body {
+	background-color: var(--color-bg);
+	color: var(--color-text);
+}
+
+.letter > .content {
+	transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+	pointer-events: none;
+}
+
+svg:has(.letter:hover) .letter > .content {
+	transform: translateX(-96px);
+}
+
+svg .letter:hover ~ .letter > .content {
+	transform: translateX(96px);
+}
+
+.stretch {
+	transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.letter:hover .stretch {
+	width: calc((var(--ow) + 192) * 1px);
+}
+
+.shift {
+	transition: x 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.letter:hover .shift {
+	x: calc((var(--ox) + 192) * 1px);
+}
+
+.bracket-wrap:hover .bracket-l,
+.bracket-wrap:focus-within .bracket-l {
+	transform: translateX(-6px);
+}
+
+.bracket-wrap:hover .bracket-r,
+.bracket-wrap:focus-within .bracket-r {
+	transform: translateX(6px);
+}
+
+body::after {
+	content: "";
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 200%;
+	height: 200%;
+	background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIj48ZmlsdGVyIGlkPSJuIiB4PSIwIiB5PSIwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj48ZmVUdXJidWxlbmNlIHR5cGU9ImZyYWN0YWxOb2lzZSIgYmFzZUZyZXF1ZW5jeT0iMC4yNSIgbnVtT2N0YXZlcz0iMSIgc2VlZD0iMyIgc3RpdGNoVGlsZXM9InN0aXRjaCIvPjxmZUNvbG9yTWF0cml4IHR5cGU9InNhdHVyYXRlIiB2YWx1ZXM9IjAiLz48ZmVDb21wb25lbnRUcmFuc2Zlcj48ZmVGdW5jQSB0eXBlPSJkaXNjcmV0ZSIgdGFibGVWYWx1ZXM9IjAgMC4wNiAwLjA2IDAuMTIiLz48L2ZlQ29tcG9uZW50VHJhbnNmZXI+PC9maWx0ZXI+PHJlY3Qgd2lkdGg9IjIwMCIgaGVpZ2h0PSIyMDAiIGZpbHRlcj0idXJsKCNuKSIvPjwvc3ZnPg==");
+	background-size: 200px 200px;
+	animation: grain 1s steps(10) infinite;
+	pointer-events: none;
+	z-index: 1;
+	image-rendering: pixelated;
+}
